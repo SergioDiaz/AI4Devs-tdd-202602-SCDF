@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "test": "npm --prefix backend test && npm --prefix frontend test"
+  },
   "dependencies": {
     "dotenv": "^16.4.5"
   },
